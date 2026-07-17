@@ -1,0 +1,6 @@
+D:\University Bacău\PAWD\calculator\calculator\obj\Debug\net8.0-windows\calculator.Form1.resources
+D:\University Bacău\PAWD\calculator\calculator\obj\Debug\net8.0-windows\calculator.csproj.GenerateResource.cache
+D:\University Bacău\PAWD\calculator\calculator\obj\Debug\net8.0-windows\calculator.GeneratedMSBuildEditorConfig.editorconfig
+D:\University Bacău\PAWD\calculator\calculator\obj\Debug\net8.0-windows\calculator.AssemblyInfoInputs.cache
+D:\University Bacău\PAWD\calculator\calculator\obj\Debug\net8.0-windows\calculator.AssemblyInfo.cs
+D:\University Bacău\PAWD\calculator\calculator\obj\Debug\net8.0-windows\calculator.csproj.CoreCompileInputs.cache
