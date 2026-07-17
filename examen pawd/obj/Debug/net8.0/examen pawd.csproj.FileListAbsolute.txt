@@ -1,0 +1,14 @@
+C:\Users\Student1\Desktop\examen pawd\bin\Debug\net8.0\examen pawd.exe
+C:\Users\Student1\Desktop\examen pawd\bin\Debug\net8.0\examen pawd.deps.json
+C:\Users\Student1\Desktop\examen pawd\bin\Debug\net8.0\examen pawd.runtimeconfig.json
+C:\Users\Student1\Desktop\examen pawd\bin\Debug\net8.0\examen pawd.dll
+C:\Users\Student1\Desktop\examen pawd\bin\Debug\net8.0\examen pawd.pdb
+C:\Users\Student1\Desktop\examen pawd\obj\Debug\net8.0\examen pawd.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student1\Desktop\examen pawd\obj\Debug\net8.0\examen pawd.AssemblyInfoInputs.cache
+C:\Users\Student1\Desktop\examen pawd\obj\Debug\net8.0\examen pawd.AssemblyInfo.cs
+C:\Users\Student1\Desktop\examen pawd\obj\Debug\net8.0\examen pawd.csproj.CoreCompileInputs.cache
+C:\Users\Student1\Desktop\examen pawd\obj\Debug\net8.0\examen pawd.dll
+C:\Users\Student1\Desktop\examen pawd\obj\Debug\net8.0\refint\examen pawd.dll
+C:\Users\Student1\Desktop\examen pawd\obj\Debug\net8.0\examen pawd.pdb
+C:\Users\Student1\Desktop\examen pawd\obj\Debug\net8.0\examen pawd.genruntimeconfig.cache
+C:\Users\Student1\Desktop\examen pawd\obj\Debug\net8.0\ref\examen pawd.dll
